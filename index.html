@@ -1,0 +1,83 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>To-Do List with Timer</title>
+    <!-- Bootstrap CSS -->
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <header id="page-header" class="bg-white border-bottom">
+      <div class="container py-3">
+        <h1 class="h4 mb-0">To-Do List with Timer</h1>
+      </div>
+    </header>
+
+    <main class="container py-4">
+      <div class="row g-4">
+        <div class="col-12 col-md-10 offset-md-1 col-lg-8 offset-lg-2">
+          <section id="add-task" class="card mb-3">
+            <div class="card-body">
+              <h2 class="h5">Add Task</h2>
+              <form id="task-form" class="row gy-2 gx-2 align-items-center">
+                <div class="col-12">
+                  <input
+                    type="text"
+                    id="task-title"
+                    class="form-control"
+                    placeholder="Task title"
+                    required
+                  />
+                </div>
+                <div class="col-6">
+                  <label class="form-label">Duration (minutes)</label>
+                  <input
+                    type="number"
+                    id="task-duration"
+                    class="form-control"
+                    min="1"
+                    value="25"
+                    required
+                  />
+                </div>
+                <div class="col-6">
+                  <label class="form-label">Due date</label>
+                  <input
+                    type="date"
+                    id="task-due"
+                    class="form-control"
+                    placeholder="Due date"
+                  />
+                </div>
+                <div class="col-12">
+                  <button id="add-btn" class="btn btn-primary w-100">
+                    Add Task
+                  </button>
+                </div>
+              </form>
+            </div>
+          </section>
+          <section id="tasks" class="card">
+            <div class="card-body">
+              <h2 class="h5">Active Tasks</h2>
+              <ul id="task-list" class="list-unstyled mb-0"></ul>
+            </div>
+          </section>
+        </div>
+      </div>
+    </main>
+
+    <button id="to-top" title="Back to top">↑</button>
+
+    <!-- Libraries from CDN -->
+    <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+    <!-- Bootstrap JS bundle -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="main.js"></script>
+  </body>
+</html>
